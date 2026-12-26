@@ -23,7 +23,7 @@ The résumé link expects the PDF at `assets/Yash-Doshi-Resume.pdf`. Keep that f
 
 ## Updating content
 
-- Edit `index.html` for your introduction, experience, skills, education, and links.
+- Edit `index.html` for your introduction, experience (including the course assignment video link), skills, education, and links.
 - Edit `styles.css` for layout, typography, colors, and spacing.
 - `script.js` only handles the mobile navigation and current year.
 
