@@ -1,4 +1,126 @@
-:root{--paper:#f7f7f4;--ink:#20231f;--muted:#777b73;--line:#dedfd8;--green:#b9d36b;--serif:Georgia,'Times New Roman',serif;--sans:'DM Sans',Arial,sans-serif;--display:'Manrope',Arial,sans-serif;--mono:'DM Mono',monospace}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}.site-shell{max-width:1440px;margin:auto;padding:0 7.2%}.topbar{height:88px;display:flex;align-items:center;border-bottom:1px solid var(--line);gap:42px}.wordmark{font:800 25px var(--display);letter-spacing:-2px;color:var(--ink);text-decoration:none}.wordmark span,.orbit-core span{color:#8ba943}.nav-links{display:flex;gap:31px;margin-left:auto}.nav-links a,.nav-contact,.hero-socials a,.text-link,.contact-links a{font:500 12px var(--mono);text-decoration:none;color:var(--muted);transition:color .2s}.nav-links a:hover,.nav-contact:hover,.hero-socials a:hover,.text-link:hover,.contact-links a:hover{color:var(--ink)}.nav-contact{color:var(--ink);border:1px solid var(--line);padding:12px 16px}.nav-contact span{margin-left:12px}.menu-toggle{display:none}.hero{min-height:670px;position:relative;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;padding:80px 0 100px;border-bottom:1px solid var(--line);overflow:hidden}.eyebrow,.section-label,.job-period,.job-location,.aside-note span,.aside-index,.hero-bottom,.impact-source,.skill-group h3,.education-date,.contact-overline,.footer,.impact-note{font:10px var(--mono);letter-spacing:1.2px}.eyebrow{color:var(--muted);display:flex;align-items:center;gap:12px}.status-dot,.current-tag i{width:7px;height:7px;border-radius:50%;background:#8ba943;display:inline-block}.eyebrow-divider{color:#b5b7ae}.hero h1{font:600 clamp(48px,6.4vw,88px)/1.05 var(--display);letter-spacing:-5px;margin:31px 0 24px}.hero h1 em,.skills-layout h2 em,.contact-section h2 em{font:italic 500 1em var(--serif);letter-spacing:-4px}.hero-intro{font-size:16px;line-height:1.8;color:#656960;max-width:490px}.hero-actions{display:flex;align-items:center;gap:27px;margin-top:34px}.button{display:inline-flex;align-items:center;gap:26px;padding:15px 19px;text-decoration:none;font:11px var(--mono)}.button-dark{background:var(--ink);color:white}.button-dark span{font-size:16px}.text-link{color:var(--ink)}.text-link span{margin-left:8px}.hero-socials{display:flex;gap:25px;margin-top:72px}.hero-aside{height:420px;position:relative;display:flex;align-items:center;justify-content:center}.orbit{position:absolute;border:1px solid #e0e1da;border-radius:50%;transform:rotate(-25deg)}.orbit-one{width:330px;height:220px}.orbit-two{width:260px;height:350px;transform:rotate(35deg)}.orbit-core{width:110px;height:110px;border-radius:50%;background:#eceee6;display:grid;place-items:center;font:800 35px var(--display);letter-spacing:-4px;z-index:1}.aside-note{position:absolute;display:flex;flex-direction:column;gap:8px;background:var(--paper);padding:9px 12px}.aside-note span,.aside-index{font-size:8px;color:#999d92}.aside-note strong{font:600 12px var(--display)}.note-top{top:56px;right:3px}.note-bottom{bottom:62px;left:0}.aside-index{position:absolute;bottom:5px;right:0}.hero-bottom{position:absolute;bottom:25px;left:0;right:0;display:flex;align-items:center;gap:16px;color:#92968c;font-size:8px}.scroll-line{height:1px;background:var(--line);width:75px}.hero-bottom span:last-child{margin-left:auto}.section{padding:112px 0;border-bottom:1px solid var(--line)}.section-label{color:#888d82;white-space:nowrap}.section-label span{color:var(--ink);margin-right:12px}.about-content{display:grid;grid-template-columns:1fr 1fr;gap:8%;margin-top:55px}.about-content h2,.skills-layout h2{font:600 clamp(36px,4.3vw,58px)/1.12 var(--display);letter-spacing:-3px;margin:0}.about-content h2 span{font:italic 500 1em var(--serif);color:#8a8e82}.about-text{max-width:510px}.about-text p{font-size:14px;line-height:1.9;color:#62675e;margin:0 0 17px}.about-text .about-footnote{color:var(--ink);font-size:12px;padding-top:9px}.section-heading{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:54px}.section-kicker{font:italic 19px/1.35 var(--serif);color:#777c70;margin:0}.timeline{border-top:1px solid var(--line)}.job{display:grid;grid-template-columns:25% 1fr;gap:4%;padding:39px 0 42px;border-bottom:1px solid var(--line)}.job-meta{display:flex;flex-direction:column;gap:11px;padding-top:7px}.job-period{color:#666b61}.job-location{color:#a1a499;font-size:9px}.job-main h3,.education-item h3{font:650 21px var(--display);letter-spacing:-.7px;margin:0}.job-title-row{display:flex;align-items:center;gap:15px}.current-tag{font:9px var(--mono);color:#6d8832;letter-spacing:1px;display:flex;align-items:center;gap:7px}.current-tag i{width:6px;height:6px}.company{font-size:13px;color:#73786e;margin:7px 0 20px}.company span{padding:0 5px;color:#b3b5ac}.job-main ul{padding-left:18px;margin:0;max-width:760px}.job-main li{font-size:13px;line-height:1.8;color:#62675e;padding:0 0 7px 3px}.job-main li::marker{color:#9cac75}.tag-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.tag-list span{font:9px var(--mono);color:#6e7468;background:#edefe8;padding:7px 9px}.impact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.impact-card{min-height:225px;background:#eff0e9;padding:27px 30px;position:relative}.impact-card:nth-child(2){background:#e9ecdf}.impact-card:nth-child(3){background:#eceee7}.impact-card.impact-wide{background:#e6e9dc}.impact-number{font:600 clamp(43px,5vw,66px)/1 var(--display);letter-spacing:-4px}.impact-number span{color:#8ba943}.impact-card h3{font:600 15px var(--display);margin:15px 0 7px}.impact-card p{font-size:12px;color:#70766b;line-height:1.65;max-width:360px;margin:0}.impact-source{position:absolute;right:27px;bottom:25px;color:#969b8d;font-size:8px}.impact-note{font-size:9px;letter-spacing:0;color:#92968c;margin-top:17px}.skills-layout{display:grid;grid-template-columns:1fr 1fr;gap:8%;margin-top:52px}.skills-layout h2{font-size:47px}.skills-layout h2 em{color:#8a8e82}.skill-group{padding:0 0 19px;margin-bottom:20px;border-bottom:1px solid var(--line)}.skill-group h3{color:#999d92;font-size:9px;margin:0 0 11px}.skill-group p{font:500 14px var(--display);margin:0;line-height:1.8}.skill-group p span{color:#aeb1a7;padding:0 5px}.education-list{border-top:1px solid var(--line);margin-top:44px}.education-item{display:grid;grid-template-columns:25% 1fr 70px;gap:4%;padding:32px 0;border-bottom:1px solid var(--line);align-items:start}.education-date{font-size:9px;color:#777c72;padding-top:6px}.education-item h3{font-size:18px}.degree{font-size:13px;color:#6c7168;margin:7px 0}.school-detail{font-size:11px;color:#8b9085;line-height:1.7;margin:0}.school-detail span{padding:0 5px}.education-mark{font:800 16px var(--display);color:#aeb39f;justify-self:end}.contact-section{padding:110px 0 95px}.contact-overline{color:#969b8e;margin:55px 0 18px}.contact-section h2{font:600 clamp(43px,6vw,76px)/1.05 var(--display);letter-spacing:-4px;margin:0 0 28px}.contact-section h2 em{color:#8a8e82}.contact-email{font:500 clamp(16px,2vw,22px) var(--display);color:var(--ink);text-decoration:none;border-bottom:1px solid #b9bdb0;padding-bottom:8px}.contact-email span{font-size:15px;margin-left:15px}.contact-links{display:flex;gap:25px;margin-top:54px}.footer{border-top:1px solid var(--line);min-height:83px;display:flex;align-items:center;justify-content:space-between;color:#92968c;font-size:8px}.footer .wordmark{font-size:21px}.footer a:last-child{color:var(--muted);text-decoration:none}.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:800px){.site-shell{padding:0 6%}.topbar{height:72px;gap:15px}.nav-links{gap:15px}.nav-links a{font-size:10px}.nav-contact{font-size:10px;padding:10px}.hero{min-height:590px;grid-template-columns:1fr .55fr;padding:70px 0 90px}.hero h1{font-size:clamp(48px,8vw,68px);letter-spacing:-3px}.hero-aside{transform:scale(.78);transform-origin:center}.about-content,.skills-layout{gap:5%}.job{grid-template-columns:22% 1fr;gap:3%}.section{padding:85px 0}}
-@media(max-width:600px){.site-shell{padding:0 22px}.topbar{height:68px}.menu-toggle{display:flex;margin-left:auto;background:none;border:0;padding:10px;flex-direction:column;gap:5px}.menu-toggle span{display:block;width:20px;height:1px;background:var(--ink)}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:22px;background:var(--paper);border-bottom:1px solid var(--line);z-index:5;flex-direction:column;gap:20px}.nav-links.open{display:flex}.nav-links a{font-size:12px}.nav-contact{display:none}.hero{display:block;min-height:640px;padding:76px 0 90px}.hero h1{font-size:53px;letter-spacing:-3px;margin-top:27px}.hero-intro{font-size:14px;max-width:390px}.hero-aside{height:180px;margin-top:28px;transform:scale(.63);transform-origin:top center;margin-bottom:-60px}.orbit-one{width:260px;height:170px}.orbit-two{width:200px;height:270px}.note-top{top:4px;right:-35px}.note-bottom{bottom:15px;left:-25px}.aside-index{bottom:-12px;right:-30px}.hero-socials{margin-top:37px}.hero-bottom{bottom:22px}.section{padding:75px 0}.about-content,.skills-layout{grid-template-columns:1fr;gap:27px;margin-top:37px}.about-content h2,.skills-layout h2{font-size:43px}.about-text p{font-size:13px}.section-heading{margin-bottom:34px}.section-kicker{font-size:16px}.job{grid-template-columns:1fr;gap:16px;padding:29px 0}.job-meta{flex-direction:row;justify-content:space-between}.job-main h3{font-size:18px}.job-main li{font-size:12px}.impact-grid{grid-template-columns:1fr}.impact-card{min-height:200px}.impact-number{font-size:57px}.skills-layout h2{margin-bottom:12px}.education-item{grid-template-columns:1fr 42px;gap:8px;padding:26px 0}.education-date{grid-column:1/-1}.education-item h3{font-size:16px}.education-mark{grid-column:2;grid-row:2}.school-detail{font-size:10px}.contact-section{padding:80px 0 70px}.contact-overline{margin-top:42px}.contact-section h2{font-size:49px}.footer{gap:12px;flex-wrap:wrap;padding:18px 0}.footer span:nth-child(2){display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+:root {
+  --paper: #ffffff;
+  --ink: #111111;
+  --body: #222222;
+  --muted: #555555;
+  --line: #dddddd;
+  --link: #174ea6;
+  --sans: Arial, Helvetica, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { margin: 0; background: var(--paper); color: var(--body); font-family: var(--sans); font-size: 16px; line-height: 1.65; }
+a { color: var(--link); }
+.site-shell { max-width: 1120px; margin: 0 auto; padding: 0 34px; }
+.topbar { min-height: 76px; display: flex; align-items: center; gap: 30px; border-bottom: 1px solid var(--line); }
+.wordmark { color: var(--ink); text-decoration: none; font-size: 20px; font-weight: 700; letter-spacing: -.4px; white-space: nowrap; }
+.wordmark span { color: var(--ink); }
+.nav-links { display: flex; gap: 24px; margin-left: auto; }
+.nav-links a, .nav-contact, .hero-socials a, .text-link, .contact-links a, .footer a:last-child { font-size: 14px; color: var(--link); text-decoration: none; }
+.nav-links a:hover, .nav-contact:hover, .hero-socials a:hover, .text-link:hover, .contact-links a:hover { text-decoration: underline; }
+.nav-contact { border: 1px solid var(--line); padding: 8px 12px; color: var(--ink); }
+.nav-contact span { margin-left: 5px; }
+.menu-toggle { display: none; }
+.hero { padding: 82px 0 70px; border-bottom: 1px solid var(--line); }
+.eyebrow, .section-label, .job-period, .job-location, .impact-source, .skill-group h3, .education-date, .contact-overline, .footer, .impact-note { font-size: 12px; letter-spacing: .35px; }
+.eyebrow { color: var(--muted); margin: 0 0 22px; }
+.status-dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: #333; }
+.eyebrow-divider { padding: 0 8px; color: #999; }
+.hero h1 { margin: 0 0 20px; color: var(--ink); font-size: clamp(38px, 5.5vw, 60px); line-height: 1.12; letter-spacing: -1.7px; font-weight: 700; }
+.hero h1 em { font-style: normal; }
+.hero-intro { max-width: 720px; margin: 0; color: var(--body); font-size: 18px; line-height: 1.7; }
+.hero-actions { display: flex; align-items: center; gap: 22px; margin-top: 26px; }
+.button { display: inline-block; padding: 10px 15px; border: 1px solid #111; text-decoration: none; font-size: 14px; }
+.button-dark { background: #111; color: #fff; }
+.button-dark:hover { background: #333; }
+.button span { margin-left: 8px; }
+.text-link { color: var(--link); }
+.hero-socials { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 28px; }
+.section { padding: 68px 0; border-bottom: 1px solid var(--line); }
+.section-label { color: var(--muted); font-weight: 700; text-transform: uppercase; }
+.section-label span { margin-right: 9px; color: var(--ink); }
+.about-content { display: grid; grid-template-columns: 220px 1fr; gap: 50px; margin-top: 28px; }
+.about-content h2, .skills-layout h2 { margin: 0; color: var(--ink); font-size: 30px; line-height: 1.25; letter-spacing: -.6px; }
+.about-text { max-width: 760px; }
+.about-text p { margin: 0 0 16px; color: var(--body); font-size: 16px; line-height: 1.8; }
+.about-text .about-footnote { margin-top: 22px; color: var(--ink); font-weight: 600; }
+.section-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 30px; margin-bottom: 30px; }
+.section-kicker { max-width: 520px; margin: 0; color: var(--muted); font-size: 15px; text-align: right; }
+.timeline { border-top: 1px solid var(--line); }
+.job { display: grid; grid-template-columns: 210px 1fr; gap: 38px; padding: 30px 0 34px; border-bottom: 1px solid var(--line); }
+.job-meta { display: flex; flex-direction: column; gap: 7px; padding-top: 5px; }
+.job-period { color: var(--ink); font-weight: 700; }
+.job-location { color: var(--muted); }
+.job-main h3, .education-item h3 { margin: 0; color: var(--ink); font-size: 21px; line-height: 1.35; }
+.job-title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.current-tag { color: #333; font-size: 11px; font-weight: 700; letter-spacing: .4px; }
+.current-tag i { display: inline-block; width: 6px; height: 6px; margin-right: 5px; border-radius: 50%; background: #333; }
+.company { margin: 5px 0 14px; color: var(--muted); font-size: 15px; }
+.company span { padding: 0 4px; }
+.job-summary { max-width: 760px; margin: 0 0 13px; color: var(--body); font-size: 15px; line-height: 1.75; }
+.job-main ul { max-width: 760px; margin: 0; padding-left: 20px; }
+.job-main li { padding: 0 0 8px 2px; color: var(--body); font-size: 15px; line-height: 1.7; }
+.job-main li::marker { color: #555; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 13px; }
+.tag-list span { color: var(--muted); font-size: 12px; }
+.impact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); margin-top: 28px; }
+.impact-card { position: relative; min-height: 170px; padding: 22px 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fff; }
+.impact-number { color: var(--ink); font-size: 38px; line-height: 1.1; font-weight: 700; letter-spacing: -1px; }
+.impact-number span { color: var(--ink); }
+.impact-card h3 { margin: 10px 0 5px; color: var(--ink); font-size: 16px; }
+.impact-card p { max-width: 390px; margin: 0; color: var(--muted); font-size: 14px; }
+.impact-source { display: block; margin-top: 12px; color: var(--muted); }
+.impact-note { margin-top: 15px; color: var(--muted); }
+.skills-layout { display: grid; grid-template-columns: 220px 1fr; gap: 50px; margin-top: 28px; }
+.skill-group { padding: 0 0 17px; margin-bottom: 17px; border-bottom: 1px solid var(--line); }
+.skill-group h3 { margin: 0 0 7px; color: var(--muted); font-weight: 700; }
+.skill-group p { margin: 0; color: var(--body); font-size: 16px; line-height: 1.7; }
+.skill-group p span { padding: 0 5px; color: #888; }
+.education-list { margin-top: 28px; border-top: 1px solid var(--line); }
+.education-item { display: grid; grid-template-columns: 190px 1fr 55px; gap: 28px; align-items: start; padding: 25px 0; border-bottom: 1px solid var(--line); }
+.education-date { color: var(--muted); }
+.education-item h3 { font-size: 18px; }
+.degree { margin: 5px 0; color: var(--body); font-size: 15px; }
+.school-detail { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.school-detail span { padding: 0 5px; }
+.education-mark { color: var(--muted); font-size: 14px; font-weight: 700; text-align: right; }
+.contact-section { padding: 68px 0 60px; }
+.contact-overline { margin: 24px 0 10px; color: var(--muted); font-weight: 700; }
+.contact-section h2 { margin: 0 0 20px; color: var(--ink); font-size: 38px; line-height: 1.2; }
+.contact-section h2 em { font-style: normal; }
+.contact-email { color: var(--link); font-size: 18px; text-decoration: none; }
+.contact-email:hover { text-decoration: underline; }
+.contact-email span { margin-left: 7px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 25px; }
+.footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 15px; min-height: 70px; border-top: 1px solid var(--line); color: var(--muted); }
+.footer .wordmark { font-size: 18px; }
+@media (max-width: 760px) {
+  .site-shell { padding: 0 22px; }
+  .topbar { min-height: 68px; gap: 14px; }
+  .menu-toggle { display: flex; flex-direction: column; gap: 5px; margin-left: auto; padding: 10px; border: 0; background: transparent; }
+  .menu-toggle span { display: block; width: 21px; height: 2px; background: #111; }
+  .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; z-index: 5; flex-direction: column; gap: 15px; padding: 20px 24px; border-bottom: 1px solid var(--line); background: #fff; }
+  .nav-links.open { display: flex; }
+  .nav-contact { display: none; }
+  .hero { padding: 58px 0 52px; }
+  .hero-intro { font-size: 16px; }
+  .section { padding: 48px 0; }
+  .about-content, .skills-layout { grid-template-columns: 1fr; gap: 20px; }
+  .about-content h2, .skills-layout h2 { font-size: 27px; }
+  .section-heading { flex-direction: column; gap: 10px; }
+  .section-kicker { text-align: left; }
+  .job { grid-template-columns: 1fr; gap: 12px; padding: 25px 0; }
+  .job-meta { flex-direction: row; justify-content: space-between; gap: 10px; }
+  .job-main h3 { font-size: 19px; }
+  .job-summary, .job-main li { font-size: 14px; }
+  .impact-grid { grid-template-columns: 1fr; }
+  .impact-card { min-height: 0; }
+  .education-item { grid-template-columns: 1fr auto; gap: 7px 15px; }
+  .education-date { grid-column: 1 / -1; }
+  .education-mark { grid-column: 2; grid-row: 2; }
+  .contact-section { padding: 50px 0; }
+  .contact-section h2 { font-size: 32px; }
+  .footer { justify-content: flex-start; padding: 16px 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -1,10 +1,10 @@
 # Yash Doshi — Personal Portfolio
 
-A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript. No build step or package installation is required.
+A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript. The design uses a white background, dark text, standard system typography, and minimal visual effects. No build step or package installation is required.
 
 ## Preview locally
 
-Open `index.html` in a browser, or run a local server from this directory:
+Run a local server from this directory:
 
 ```bash
 python3 -m http.server 8000
@@ -19,14 +19,14 @@ Then visit http://localhost:8000.
 3. Commit and push to GitHub.
 4. In repository Settings → Pages, select the `main` branch and `/ (root)` if it is not already configured.
 
-The résumé PDF is stored at `assets/Yash-Doshi-Resume.pdf` and linked from the page.
+The résumé link expects the PDF at `assets/Yash-Doshi-Resume.pdf`. Keep that file in place or update the two résumé links in `index.html` to match your filename and location.
 
 ## Updating content
 
-Edit `index.html` for copy, experience, skills, education, and links. Edit `styles.css` for visual changes. `script.js` only handles the mobile navigation, current year, and subtle scroll reveals.
+- Edit `index.html` for your introduction, experience, skills, education, and links.
+- Edit `styles.css` for layout, typography, colors, and spacing.
+- `script.js` only handles the mobile navigation and current year.
 
-## Notes
+## Before publishing
 
-- Content is based on the résumé provided for this project.
-- No personal phone number is published on the page; email and professional profile links are provided instead.
-- Check dates, role titles, locations, metrics, and public-facing details before publishing.
+Check role dates, titles, locations, metrics, public-facing details, and the résumé PDF path.
